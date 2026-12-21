@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #1a1a1a;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #17324d;
+  color: white;
+  padding: 15px 30px;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: all ease-in .4s;
+}
+
+.navbar a:hover {
+  color: #e5a93d;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  background-color: #dce8f5;
+  padding: 20px;
+}
+
+.hero h1 {
+  color: #17324d;
+  font-size: 2.5rem;
+}
+
+/* FLEXBOX PRACTICE */
+
+.practice-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.practice-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  min-height: 180px;
+}
+
+/* COLOURED BOXES */
+
+.box {
+  padding: 30px;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.box-one {
+  background-color: #17324d;
+}
+
+.box-two {
+  background-color: #e5a93d;
+  color: #1a1a1a;
+}
+
+.box-three {
+  background-color: #438b72;
+}
+
+.box-four {
+  background-color: #a44b62;
+}
+
+/* SERVICES SECTION */
+
+.services-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* SERVICE CARDS */
+
+.service-card {
+  flex: 1 1 250px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #c5d0e3;
+  text-align: left;
+}
+
+.service-card h3 {
+  color: #17324d;
+}
+
+
+footer {
+  background-color: #17324d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

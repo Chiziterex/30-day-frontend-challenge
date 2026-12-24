@@ -60,6 +60,7 @@ nav a {
       color: var(--surface);
     text-decoration: none;
     font-weight: 500;
+      transition: all .4s ease-in;
 }
 
 nav a:hover {
@@ -189,7 +190,7 @@ button:hover {
     border-radius: 12px;
     font-size: 1rem;
     border: 2px solid var(--primary-deep);
-    transition: all ease-in .4s;
+    transition: all .4s ease-in;
 }
 
 .back-to-top:hover {

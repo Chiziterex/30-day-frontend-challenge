@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Owerri Roast | Coffee & Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="logo">Owerri<span>Roast</span></a>
+
+        <nav class="navbar">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">Freshly Roasted Coffee, Every Morning</h1>
+          <p class="hero-subtitle">
+            Small-batch espresso, warm pastries, and a calm space to work or
+            catch up with friends in the heart of Owerri.
+          </p>
+          <a href="#services" class="btn btn-primary">Explore Our Menu</a>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <h2 class="section-title">What We Serve</h2>
+          <p class="section-subtitle">
+            Crafted daily with locally sourced ingredients and care.
+          </p>
+
+          <div class="cards-row">
+            <article class="card">
+              <h3 class="card-title">Specialty Coffee</h3>
+              <p class="card-text">
+                Rich espressos, silky flat whites, and cold brews pulled from
+                freshly roasted beans every single morning.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Fresh Pastries</h3>
+              <p class="card-text">
+                Warm butter croissants, banana bread, and cinnamon rolls baked
+                in-house before our doors open at 7 AM.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Cozy Workspace</h3>
+              <p class="card-text">
+                Fast Wi-Fi, plenty of power outlets, and comfortable seating
+                designed for deep focus or relaxed meetings.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Inside the Café</h2>
+          <p class="section-subtitle">
+            A quick look at our brews, bites, and favorite corners.
+          </p>
+
+          <div class="gallery-grid">
+            <img
+              src="images/photo1.jpg"
+              alt="Freshly poured latte art"
+              class="gallery-item"
+            />
+            <img
+              src="images/photo2.jpg"
+              alt="Warm croissants on a wooden board"
+              class="gallery-item"
+            />
+            <img
+              src="images/photo3.jpg"
+              alt="Cozy cafe seating area"
+              class="gallery-item"
+            />
+            <img
+              src="images/photo4.jpg"
+              alt="Iced coffee on a sunny table"
+              class="gallery-item"
+            />
+            <img
+              src="images/photo5.jpg"
+              alt="Espresso machine brewing coffee"
+              class="gallery-item"
+            />
+            <img
+              src="images/photo6.jpg"
+              alt="Roasted coffee beans closeup"
+              class="gallery-item"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Visit or Message Us</h2>
+          <p class="section-subtitle">
+            Questions about catering, events, or table bookings? Send us a note.
+          </p>
+
+          <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="e.g. Tunde Adeyemi"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="e.g. tunde@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                class="form-input"
+                placeholder="How can we help you?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-text">
+          &copy; 2026 Owerri Roast Coffee & Bakery. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,354 @@
+:root {
+  --primary: #17324d;
+  --primary-hover: #244a70;
+  --accent: #f4c95d;
+  --text: #1f2933;
+  --text-light: #52606d;
+  --bg: #f8f9fb;
+  --bg-alt: #eef2f6;
+  --surface: #ffffff;
+  --border: #d9e2ec;
+  --hero-subtitle: #f0f4f8;
+  --shadow: 0 4px 12px rgba(23, 50, 77, 0.08);
+  --shadow-hover: 0 12px 24px rgba(23, 50, 77, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--primary);
+  color: var(--surface);
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+}
+
+.nav-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--surface);
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.nav-links a {
+  color: var(--surface);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.nav-links a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* hero page */
+
+.hero {
+  background-image:
+    linear-gradient(rgba(23, 50, 77, 0.72), rgba(23, 50, 77, 0.72)),
+    url("../images/hero.jpg");
+  background-color: var(--primary);
+  background-size: cover;
+  background-position: center;
+  color: var(--surface);
+  text-align: center;
+  padding: 6rem 1.5rem;
+}
+
+.hero-content {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2.25rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  color: var(--hero-subtitle);
+}
+
+.hero .btn-primary {
+  background-color: var(--accent);
+  color: var(--primary);
+}
+
+.hero .btn-primary:hover {
+  background-color: #f7d57c;
+}
+
+/* General button styling */
+
+.btn {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  padding: 0.85rem 1.8rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--surface);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* general section styling */
+
+.section-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2rem;
+  color: var(--primary);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  color: var(--text-light);
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 2.5rem;
+}
+
+.section-alt {
+  background-color: var(--bg-alt);
+}
+
+/* card in services */
+
+.card {
+  background-color: var(--surface);
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.35rem;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.card-text {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+/* gallery */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.gallery-item {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* contact */
+
+.contact-form {
+  background-color: var(--surface);
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-label {
+  display: block;
+  font-weight: 500;
+  color: var(--primary);
+  margin-bottom: 0.4rem;
+}
+
+.form-input {
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+  color: var(--text);
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(244, 201, 93, 0.45);
+  background-color: var(--surface);
+}
+
+/* footer styling */
+
+.site-footer {
+  background-color: var(--primary);
+  color: var(--surface);
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+}
+
+@media (min-width: 768px) {
+  .nav-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero {
+    padding: 8rem 2rem;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .cards-row {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .card {
+    flex: 1;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding: 5rem 0;
+  }
+
+  .hero-title {
+    font-size: 3.4rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}

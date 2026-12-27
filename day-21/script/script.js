@@ -1,4 +1,3 @@
-
 // Arithmetic shortcuts (+= and ++)
 let points = 10;
 points += 5;
@@ -22,9 +21,9 @@ console.log("count !== 18:", count !== 18);
 let age = Number(prompt("Enter your age:"));
 
 if (age >= 18) {
-  console.log("You can vote.");
+  console.log( `${age} : You can vote`);
 } else {
-  console.log("You are too young to vote.");
+  console.log( `${age} : You cannot vote`);
 }
 
 
@@ -32,17 +31,17 @@ if (age >= 18) {
 let score = Number(prompt("Enter your score:"));
 
 if (score >= 70 && score <= 100) {
-  console.log("Grade A");
+  console.log( `${score} : Grade A`);
 } else if (score >= 60 && score <=69) {
-  console.log("Grade B");
+  console.log(`${score} : Grade B`);
 } else if (score >= 50 && score <= 59) {
-  console.log("Grade C");
+  console.log(`${score} : Grade C`);
 } else if (score >= 45 && score <= 49) {
-  console.log("Grade D");
+  console.log(`${score} : Grade D`);
 } else if (score >= 40 && score <= 44) {
-  console.log("Grade D");
+  console.log(`${score} : Grade E`);
 } else if (score >= 0 && score <= 39) {
-  console.log("Grade F");
+  console.log(`${score} : Grade F`);
 } else {
   console.log("Invalid score.");
 }

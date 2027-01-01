@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Mini-Project — Bill Splitter &amp; Tasks</title>
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>Bill Split &amp; Task Notes</h1>
+        <p class="subtitle">
+          Small-step JavaScript mini-project with validation and DOM updates.
+        </p>
+      </header>
+
+      <section class="card" aria-labelledby="bill-heading">
+        <h2 id="bill-heading">Bill Splitter</h2>
+        <form id="bill-form" novalidate>
+          <div class="field">
+            <label for="bill-amount">Bill Amount</label>
+            <input
+              type="number"
+              id="bill-amount"
+              name="billAmount"
+              step="0.01"
+              placeholder="e.g. 12000"
+            />
+          </div>
+
+          <div class="field">
+            <label for="tip-percent">Tip (%)</label>
+            <input
+              type="number"
+              id="tip-percent"
+              name="tipPercent"
+              step="1"
+              placeholder="e.g. 10"
+            />
+          </div>
+
+          <div class="field">
+            <label for="people-count">Number of People</label>
+            <input
+              type="number"
+              id="people-count"
+              name="peopleCount"
+              step="1"
+              placeholder="e.g. 3"
+            />
+          </div>
+
+          <div class="actions">
+            <button type="submit" id="calculate-btn">Calculate Split</button>
+            <button type="button" id="clear-bill-btn" class="secondary">
+              Clear
+            </button>
+          </div>
+        </form>
+        <p id="bill-result" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="card" aria-labelledby="tasks-heading">
+        <h2 id="tasks-heading">Split Checklist</h2>
+        <form id="task-form" novalidate>
+          <div class="field">
+            <label for="task-input">Add a task</label>
+            <input
+              type="text"
+              id="task-input"
+              name="taskInput"
+              placeholder="e.g. Send receipt to group chat"
+            />
+          </div>
+          <div class="actions">
+            <button type="submit" id="add-task-btn">Add Task</button>
+            <button type="button" id="clear-tasks-btn" class="secondary">
+              Clear Done
+            </button>
+          </div>
+        </form>
+        <p id="task-status" class="status" aria-live="polite"></p>
+        <ul id="task-list" class="task-list"></ul>
+        <p id="task-summary" class="summary">0 tasks</p>
+      </section>
+    </main>
+
+    <script src="./script/script.js"></script>
+  </body>
+</html>

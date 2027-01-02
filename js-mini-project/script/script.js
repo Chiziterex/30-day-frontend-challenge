@@ -77,6 +77,8 @@ function handleBillSubmit(event) {
   );
 }
 
+// for the checklist
+
 function renderTasks() {
   taskList.textContent = "";
   let doneCount = 0;

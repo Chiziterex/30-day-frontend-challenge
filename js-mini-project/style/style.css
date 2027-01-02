@@ -139,6 +139,8 @@ button.secondary:hover {
   color: var(--success);
 }
 
+/* Task styles */
+
 .task-list {
   list-style: none;
   padding: 0;
